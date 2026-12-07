@@ -1,7 +1,7 @@
 ![Siru (Ruby) Lu](header.jpg)
 ## Hi there, I'm Siru (Ruby) Lu. 
 
-**I'm a researcher who applies quantitative methods to strengthen my social science research. I work on a series of academic and personal projects, currently focusing on history and psychology. I love building research that is intellectually challenging and socially meaningful. I do graphic design on the side as a hobby!**
+**I'm a researcher who applies quantitative methods to strengthen my social science research.** I work on a series of academic and personal projects, currently focusing on history and psychology. I love building research that is intellectually challenging and socially meaningful. I do graphic design on the side as a hobby!
 
 
 ### 🔭 Currently working on

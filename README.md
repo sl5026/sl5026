@@ -11,7 +11,7 @@
 - **How America went from Chinese to Japanese tea:** A history project on how American tea drinking moved from Chinese green tea to Japanese green tea and later to black tea. I focus on the first shift, using Edward Said's Orientalism to look at how imagined versions of China and Japan became opposites that helped Americans define themselves in the late 19th and early 20th centuries.
 
 ### 📊 Past research
-- **How AI handles people in crisis:** What should an AI say to someone dealing with domestic violence or a mental health crisis? At Columbia's School of Social Work, I go through psychology research and existing safety benchmarks, tighten our evaluation criteria, and keep adjusting prompts until the responses are safer and more supportive. We're also building a website that puts these improvements into practice.
+- **How AI handles people in crisis** ([code](https://github.com/sl5026/ipv-response-guide)): What should an AI say to someone dealing with domestic violence or a mental health crisis? At Columbia's School of Social Work, I go through psychology research and existing safety benchmarks, tighten our evaluation criteria, and keep adjusting prompts until the responses are safer and more supportive. We're also building an app that puts these improvements into practice.
 
 - **Who gets punished for what they said, and does it depend on the school?** I looked at 1,066 cases from 2013 to 2024 where U.S. universities sanctioned faculty after an incident, and used mixed-effects models to see whether private and public schools handle these cases differently. They do: private schools were 10.3 percentage points more likely to sanction.
 
@@ -22,7 +22,7 @@
 
 ### Other stuff I'm into
 - **History:** I love social and cultural history, and I'm always looking for ways to bring numbers into it (They should help tell the story, not become the story, though!).
-- **Design:** I do print design like postcards and posters, plus web stuff. I designed a cocktail mixer for a sci-fi world I made up for a creative writing project.
+- **Design:** I do print design like postcards and posters, plus web stuff. I designed [a cocktail mixer](https://theorioncluster.netlify.app) for a sci-fi world I made up for a creative writing project.
 - **Sports data, just for fun:** Lately that's been digging into Inter Miami's numbers.
 
 ### 📫 Find me
